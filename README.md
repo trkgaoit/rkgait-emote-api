@@ -1,2 +1,1 @@
-# rkgait-emote-api
-
+# EMOTE-API-OB55
